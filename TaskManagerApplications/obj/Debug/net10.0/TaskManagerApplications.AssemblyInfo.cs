@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TaskManagerApplications")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4c751073c383366b1c663529e4facc39c132452d")]
 [assembly: System.Reflection.AssemblyProductAttribute("TaskManagerApplications")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TaskManagerApplications")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
