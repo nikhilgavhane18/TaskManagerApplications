@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TaskManagerApplications/TaskManagerApplications.csproj" />
+  <Project Path="Utility/Utility.csproj" />
+</Solution>

@@ -1,0 +1,411 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\repository\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\repository\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\repository\\irepository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\repository\\irepository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\controllers\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\controllers\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\models\\tasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\models\\tasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\migrations\\20260417082601_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\migrations\\20260417082601_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|c:\\users\\coditas-admin\\source\\repos\\taskmanagerapplications\\taskmanagerapplications\\taskmanagerapplications.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BE8B0F51-5FF4-F40F-0D58-6251CC004A55}|TaskManagerApplications\\TaskManagerApplications.csproj|solutionrelative:taskmanagerapplications\\taskmanagerapplications.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "TaskManagerApplications\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T10:02:03.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Repository\\IRepository\\IRepository.cs",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Repository\\IRepository\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Repository\\IRepository\\IRepository.cs",
+              "RelativeToolTip": "TaskManagerApplications\\Repository\\IRepository\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T07:41:29.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Repository\\Repository\\Repository.cs",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Repository\\Repository\\Repository.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Repository\\Repository\\Repository.cs",
+              "RelativeToolTip": "TaskManagerApplications\\Repository\\Repository\\Repository.cs",
+              "ViewState": "AgIAAAMAAADQLjMzMzMLwAgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T07:50:54.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TaskManagerApplications\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAsAAADAMjMzMzMbwBQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T10:03:35.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "TaskManagerApplications\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T10:41:43.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Program.cs",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Program.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Program.cs",
+              "RelativeToolTip": "TaskManagerApplications\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T06:44:43.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "TaskManagerApplications\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T10:02:21.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "TaskManagerApplications\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAMzMzMzMbwDsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T07:19:54.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Views\\Category\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "TaskManagerApplications\\Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T10:02:41.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Controllers\\TaskController.cs",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Controllers\\TaskController.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Controllers\\TaskController.cs",
+              "RelativeToolTip": "TaskManagerApplications\\Controllers\\TaskController.cs",
+              "ViewState": "AgIAAA4AAAAAmZmZmZklwB0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T07:30:46.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Tasks.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Models\\Tasks.cs",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Models\\Tasks.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Models\\Tasks.cs",
+              "RelativeToolTip": "TaskManagerApplications\\Models\\Tasks.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T07:14:10.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Models\\Category.cs",
+              "RelativeToolTip": "TaskManagerApplications\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T06:38:26.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Controllers\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Controllers\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Controllers\\ErrorViewModel.cs",
+              "RelativeToolTip": "TaskManagerApplications\\Controllers\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:17:31.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\Category\\Delete.cshtml",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Views\\Category\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\Category\\Delete.cshtml",
+              "RelativeToolTip": "TaskManagerApplications\\Views\\Category\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T10:03:01.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "TaskManagerApplications\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T06:32:48.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "TaskManagerApplications\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T10:48:15.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "TaskManagerApplications\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T10:48:17.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "TaskManagerApplications\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T10:43:36.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "TaskManagerApplications\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T10:43:41.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\appsettings.json",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\appsettings.json",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\appsettings.json",
+              "RelativeToolTip": "TaskManagerApplications\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-17T06:40:41.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TaskManagerApplications\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-17T10:33:29.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260417082601_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Migrations\\20260417082601_InitialCreate.cs",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\Migrations\\20260417082601_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\Migrations\\20260417082601_InitialCreate.cs",
+              "RelativeToolTip": "TaskManagerApplications\\Migrations\\20260417082601_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T08:26:02.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TaskManagerApplications.csproj",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\TaskManagerApplications.csproj",
+              "RelativeDocumentMoniker": "TaskManagerApplications\\TaskManagerApplications.csproj",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\TaskManagerApplications\\TaskManagerApplications\\TaskManagerApplications.csproj",
+              "RelativeToolTip": "TaskManagerApplications\\TaskManagerApplications.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T07:38:15.279Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
